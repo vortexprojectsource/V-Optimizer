@@ -1,0 +1,40 @@
+# Visual Studio / MSBuild build outputs & cache
+bin/
+obj/
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.sln.docstates
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.ipch
+*.tlog
+*.log
+*.tmp
+*.bak
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.lastbuildstate
+
+# Node / Vercel / LicenseServer local artifacts
+node_modules/
+.vercel/
+.env
+.env.local
+LicenseServer/db.json
+
+# OS / Editor
+Thumbs.db
+Desktop.ini
+.DS_Store
